@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر فلاتر المياه</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#6366f1',secondary:'#818cf8'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body {
+font-family: 'Tajawal', sans-serif;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+-webkit-appearance: none;
+margin: 0;
+}
+input[type="number"] {
+-moz-appearance: textfield;
+}
+</style>
+</head>
+<body class="bg-white">
+<!-- Header -->
+<header class="bg-gradient-to-l from-indigo-900 to-primary py-4 sticky top-0 z-50">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-8">
+<div class="font-['Pacifico'] text-2xl text-white">logo</div>
+<nav class="hidden lg:flex items-center gap-6">
+<a href="#" class="text-white/90 hover:text-white transition">الرئيسية</a>
+<a href="#" class="text-white/90 hover:text-white transition">المنتجات</a>
+<a href="#" class="text-white/90 hover:text-white transition">الخدمات</a>
+<a href="#" class="text-white/90 hover:text-white transition">من نحن</a>
+<a href="#" class="text-white/90 hover:text-white transition">تواصل معنا</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-6">
+<button class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 !rounded-button">تسجيل الدخول</button>
+<button class="bg-white text-primary px-4 py-2 !rounded-button">إنشاء حساب</button>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center relative">
+<i class="ri-shopping-cart-line ri-lg text-white"></i>
+<span class="absolute -top-1 -right-1 bg-white text-primary text-xs w-5 h-5 flex items-center justify-center rounded-full">3</span>
+</div>
+<div class="lg:hidden w-10 h-10 flex items-center justify-center">
+<i class="ri-menu-line ri-lg text-white"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="pt-20 pb-32 bg-gradient-to-br from-indigo-50 via-white to-white overflow-hidden">
+<div class="container mx-auto px-4">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="text-center lg:text-right space-y-8">
+<div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur px-4 py-2 rounded-full border border-indigo-100 mb-4">
+<span class="text-primary font-medium">تقنية متطورة</span>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-primary font-medium">جودة عالمية</span>
+</div>
+<h1 class="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
+مياه نقية <span class="text-primary">100%</span><br>
+لحياة أكثر صحة
+</h1>
+<p class="text-lg text-gray-600 max-w-xl mx-auto lg:mx-0">
+اكتشف أحدث تقنيات تنقية المياه مع مجموعة متكاملة من الحلول المبتكرة. نضمن لك مياهاً نقية وصحية على مدار الساعة.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 !rounded-button font-medium whitespace-nowrap group">
+تسوق الآن
+<i class="ri-arrow-left-line mr-2 transition-transform group-hover:-translate-x-2"></i>
+</button>
+<button class="bg-white hover:bg-gray-50 text-gray-900 px-8 py-4 !rounded-button font-medium whitespace-nowrap border-2 border-gray-200">
+تواصل معنا
+</button>
+</div>
+<div class="flex items-center justify-center lg:justify-start gap-8 mt-12">
+<div class="text-center">
+<div class="text-2xl font-bold text-gray-900">+1000</div>
+<div class="text-gray-600">عميل سعيد</div>
+</div>
+<div class="h-12 w-px bg-gray-200"></div>
+<div class="text-center">
+<div class="text-2xl font-bold text-gray-900">5</div>
+<div class="text-gray-600">سنوات ضمان</div>
+</div>
+<div class="h-12 w-px bg-gray-200"></div>
+<div class="text-center">
+<div class="text-2xl font-bold text-gray-900">24/7</div>
+<div class="text-gray-600">دعم فني</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1 relative">
+<div class="relative">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl"></div>
+<img src="https://readdy.ai/api/search-image?query=A%20modern%2C%20sleek%20water%20purification%20system%20with%20a%20minimalist%20design%2C%20floating%20in%20space%20with%20a%20pure%20white%20background.%20The%20device%20should%20have%20glowing%20blue%20elements%20and%20floating%20water%20droplets%20around%20it%2C%20creating%20a%20high-tech%20and%20premium%20appearance.%20The%20image%20should%20be%20clean%20and%20futuristic%20with%20excellent%20lighting%20and%20reflections&width=600&height=600&seq=2&orientation=squarish" alt="نظام تنقية المياه" class="relative w-full max-w-lg mx-auto rounded-3xl">
+</div>
+<div class="absolute top-20 left-10 bg-white rounded-2xl shadow-lg p-4 flex items-center gap-3 animate-bounce">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 text-primary">
+<i class="ri-drop-line ri-lg"></i>
+</div>
+<div>
+<div class="font-bold text-gray-900">99.9%</div>
+<div class="text-sm text-gray-600">نقاء المياه</div>
+</div>
+</div>
+<div class="absolute bottom-20 right-10 bg-white rounded-2xl shadow-lg p-4 flex items-center gap-3 animate-bounce delay-150">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 text-primary">
+<i class="ri-shield-check-line ri-lg"></i>
+</div>
+<div>
+<div class="font-bold text-gray-900">معتمد عالمياً</div>
+<div class="text-sm text-gray-600">أعلى المعايير</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">منتجاتنا المميزة</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">اختر من بين مجموعة واسعة من فلاتر المياه عالية الجودة المصممة لتلبية احتياجاتك المنزلية والتجارية</p>
+</div>
+<div class="flex justify-center mb-10">
+<div class="inline-flex bg-gray-100 p-1 rounded-full">
+<button class="px-6 py-2 rounded-full bg-primary text-white whitespace-nowrap">منزلي</button>
+<button class="px-6 py-2 rounded-full text-gray-700 whitespace-nowrap">تجاري</button>
+<button class="px-6 py-2 rounded-full text-gray-700 whitespace-nowrap">صناعي</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product 1 -->
+<div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=A%20modern%20under-sink%20water%20filter%20system%20with%20multiple%20filtration%20stages%2C%20shown%20in%20a%20clean%2C%20minimalist%20setting%20with%20a%20white%20background.%20The%20product%20should%20look%20premium%20and%20professionally%20photographed%20with%20excellent%20lighting&width=500&height=400&seq=11&orientation=squarish" alt="فلتر مياه منزلي" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-lg">فلتر مياه منزلي متعدد المراحل</h3>
+<span class="bg-blue-50 text-primary text-sm py-1 px-2 rounded">جديد</span>
+</div>
+<p class="text-gray-600 text-sm mb-4">نظام تنقية مياه متكامل بـ 5 مراحل لإزالة الشوائب والكلور</p>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-gray-900">٧٩٩ ريال</span>
+<button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center">
+<i class="ri-shopping-cart-line"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=A%20countertop%20water%20filter%20pitcher%20with%20clear%20container%20showing%20clean%20filtered%20water%2C%20modern%20design%2C%20on%20a%20white%20background%20with%20minimal%20styling.%20Professional%20product%20photography%20with%20excellent%20lighting&width=500&height=400&seq=12&orientation=squarish" alt="فلتر مياه منضدي" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-lg">فلتر مياه منضدي</h3>
+<span class="bg-green-50 text-green-600 text-sm py-1 px-2 rounded">الأكثر مبيعاً</span>
+</div>
+<p class="text-gray-600 text-sm mb-4">فلتر مياه سهل الاستخدام للمطبخ بسعة 3 لتر</p>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-gray-900">٢٩٩ ريال</span>
+<button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center">
+<i class="ri-shopping-cart-line"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=A%20whole-house%20water%20filtration%20system%20with%20large%20blue%20filter%20housing%2C%20mounted%20on%20wall%2C%20professionally%20installed.%20Clean%20white%20background%2C%20premium%20product%20photography%20with%20excellent%20lighting&width=500&height=400&seq=13&orientation=squarish" alt="فلتر مياه للمنزل بالكامل" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-lg">فلتر مياه للمنزل بالكامل</h3>
+<span class="bg-orange-50 text-orange-600 text-sm py-1 px-2 rounded">توفير</span>
+</div>
+<p class="text-gray-600 text-sm mb-4">نظام تنقية متكامل لجميع مصادر المياه في المنزل</p>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-gray-900">١٨٩٩ ريال</span>
+<button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center">
+<i class="ri-shopping-cart-line"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=A%20reverse%20osmosis%20water%20filter%20system%20for%20kitchen%20installation%2C%20showing%20multiple%20filter%20cartridges%20and%20a%20modern%20faucet.%20Clean%20white%20background%2C%20premium%20product%20photography%20with%20excellent%20lighting&width=500&height=400&seq=14&orientation=squarish" alt="فلتر مياه بتقنية التناضح العكسي" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-lg">فلتر تناضح عكسي</h3>
+<span class="bg-purple-50 text-purple-600 text-sm py-1 px-2 rounded">متميز</span>
+</div>
+<p class="text-gray-600 text-sm mb-4">نظام تنقية متطور بتقنية التناضح العكسي لمياه نقية 100%</p>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-gray-900">١٣٩٩ ريال</span>
+<button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center">
+<i class="ri-shopping-cart-line"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-10">
+<button class="border border-gray-300 hover:border-primary text-gray-700 hover:text-primary px-6 py-3 !rounded-button font-medium whitespace-nowrap">عرض جميع المنتجات</button>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-16 bg-gray-50">
+<div class="container mx-auto px-4">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">خدماتنا المتميزة</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">نقدم مجموعة متكاملة من الخدمات لضمان عمل فلاتر المياه بكفاءة عالية وإطالة عمرها الافتراضي</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-blue-50 text-primary mb-4">
+<i class="ri-tools-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-3">تركيب الفلاتر</h3>
+<p class="text-gray-600 mb-4">خدمة تركيب احترافية لجميع أنواع فلاتر المياه بواسطة فنيين متخصصين</p>
+<div class="flex items-center justify-between">
+<span class="text-sm text-gray-500">تبدأ من ١٥٠ ريال</span>
+<button class="text-primary font-medium flex items-center gap-1 whitespace-nowrap">
+احجز الآن
+<i class="ri-arrow-left-line"></i>
+</button>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-blue-50 text-primary mb-4">
+<i class="ri-service-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-3">صيانة دورية</h3>
+<p class="text-gray-600 mb-4">برامج صيانة دورية لضمان كفاءة الفلتر وإطالة عمره الافتراضي</p>
+<div class="flex items-center justify-between">
+<span class="text-sm text-gray-500">تبدأ من ٩٩ ريال</span>
+<button class="text-primary font-medium flex items-center gap-1 whitespace-nowrap">
+احجز الآن
+<i class="ri-arrow-left-line"></i>
+</button>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 transition-transform hover:shadow-md hover:-translate-y-1">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-blue-50 text-primary mb-4">
+<i class="ri-recycle-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-3">تغيير الفلاتر</h3>
+<p class="text-gray-600 mb-4">خدمة استبدال الفلاتر الداخلية بقطع غيار أصلية عالية الجودة</p>
+<div class="flex items-center justify-between">
+<span class="text-sm text-gray-500">تبدأ من ١٢٠ ريال</span>
+<button class="text-primary font-medium flex items-center gap-1 whitespace-nowrap">
+احجز الآن
+<i class="ri-arrow-left-line"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">لماذا تختارنا؟</h2>
+<p class="text-gray-600 max-w-2xl mx-auto">نحن نسعى دائماً لتقديم أفضل المنتجات والخدمات لعملائنا مع الالتزام بأعلى معايير الجودة</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Feature 1 -->
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center rounded-full bg-blue-50 text-primary mx-auto mb-4">
+<i class="ri-shield-check-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-2">ضمان الجودة</h3>
+<p class="text-gray-600">نقدم ضمان شامل على جميع منتجاتنا لمدة تصل إلى 5 سنوات</p>
+</div>
+<!-- Feature 2 -->
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center rounded-full bg-blue-50 text-primary mx-auto mb-4">
+<i class="ri-customer-service-2-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-2">خدمة ما بعد البيع</h3>
+<p class="text-gray-600">فريق دعم فني متكامل لمساعدتك في أي وقت على مدار الساعة</p>
+</div>
+<!-- Feature 3 -->
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center rounded-full bg-blue-50 text-primary mx-auto mb-4">
+<i class="ri-verified-badge-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-2">قطع غيار أصلية</h3>
+<p class="text-gray-600">نستخدم فقط قطع غيار أصلية معتمدة من الشركات المصنعة</p>
+</div>
+<!-- Feature 4 -->
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center rounded-full bg-blue-50 text-primary mx-auto mb-4">
+<i class="ri-team-line ri-2x"></i>
+</div>
+<h3 class="text-xl font-bold mb-2">فريق فني متخصص</h3>
+<p class="text-gray-600">فنيون محترفون مدربون على أعلى مستوى لتقديم خدمة متميزة</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Form -->
+<section class="py-16 bg-gray-50">
+<div class="container mx-auto px-4">
+<div class="max-w-4xl mx-auto bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="flex flex-col md:flex-row">
+<div class="md:w-1/2 p-8 bg-primary text-white">
+<h2 class="text-2xl font-bold mb-6">تواصل معنا</h2>
+<p class="mb-8">نحن هنا لمساعدتك والإجابة على جميع استفساراتك. يمكنك التواصل معنا مباشرة أو ملء النموذج وسنرد عليك في أقرب وقت.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-white/20">
+<i class="ri-map-pin-line text-white"></i>
+</div>
+<div>
+<h4 class="font-medium">العنوان</h4>
+<p class="text-sm text-white/80">شارع الملك فهد، الرياض، المملكة العربية السعودية</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-white/20">
+<i class="ri-phone-line text-white"></i>
+</div>
+<div>
+<h4 class="font-medium">اتصل بنا</h4>
+<p class="text-sm text-white/80">+966 50 123 4567</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-white/20">
+<i class="ri-mail-line text-white"></i>
+</div>
+<div>
+<h4 class="font-medium">البريد الإلكتروني</h4>
+<p class="text-sm text-white/80">info@waterfilters.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 p-8">
+<h3 class="text-xl font-bold mb-6">أرسل استفسارك</h3>
+<form>
+<div class="mb-4">
+<label for="name" class="block text-gray-700 text-sm font-medium mb-2">الاسم الكامل</label>
+<input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-primary" placeholder="أدخل اسمك الكامل">
+</div>
+<div class="mb-4">
+<label for="phone" class="block text-gray-700 text-sm font-medium mb-2">رقم الهاتف</label>
+<input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-primary" placeholder="أدخل رقم هاتفك">
+</div>
+<div class="mb-4">
+<label for="email" class="block text-gray-700 text-sm font-medium mb-2">البريد الإلكتروني</label>
+<input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-primary" placeholder="أدخل بريدك الإلكتروني">
+</div>
+<div class="mb-4">
+<label for="service" class="block text-gray-700 text-sm font-medium mb-2">نوع الخدمة</label>
+<div class="relative">
+<select id="service" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-primary appearance-none pr-8">
+<option value="">اختر نوع الخدمة</option>
+<option value="installation">تركيب فلتر</option>
+<option value="maintenance">صيانة</option>
+<option value="replacement">تغيير فلتر</option>
+<option value="consultation">استشارة</option>
+</select>
+<div class="absolute left-3 top-1/2 transform -translate-y-1/2 pointer-events-none">
+<i class="ri-arrow-down-s-line text-gray-400"></i>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<label for="message" class="block text-gray-700 text-sm font-medium mb-2">الرسالة</label>
+<textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-primary" placeholder="اكتب رسالتك هنا..."></textarea>
+</div>
+<button type="submit" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 !rounded-button font-medium whitespace-nowrap w-full">إرسال الرسالة</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="h-[400px] relative overflow-hidden">
+<div style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');" class="bg-cover bg-center h-full"></div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white pt-16 pb-8">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+<div>
+<div class="font-['Pacifico'] text-3xl text-white mb-4">logo</div>
+<p class="text-gray-400 mb-6">نقدم أفضل حلول تنقية المياه بأعلى معايير الجودة لضمان مياه نظيفة وصحية لك ولعائلتك.</p>
+<div class="flex space-x-4 space-x-reverse">
+<a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition">
+<i class="ri-facebook-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition">
+<i class="ri-twitter-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition">
+<i class="ri-instagram-fill text-white"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-primary transition">
+<i class="ri-youtube-fill text-white"></i>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-4">روابط سريعة</h3>
+<ul class="space-y-3">
+<li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">المنتجات</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">تواصل معنا</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-4">خدماتنا</h3>
+<ul class="space-y-3">
+<li><a href="#" class="text-gray-400 hover:text-white transition">تركيب الفلاتر</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">صيانة دورية</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">تغيير الفلاتر</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">فحص جودة المياه</a></li>
+<li><a href="#" class="text-gray-400 hover:text-white transition">استشارات فنية</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-4">تواصل معنا</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<div class="w-5 h-5 flex items-center justify-center mt-1">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+<span class="text-gray-400">شارع الملك فهد، الرياض، المملكة العربية السعودية</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-line text-primary"></i>
+</div>
+<span class="text-gray-400">+966 50 123 4567</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line text-primary"></i>
+</div>
+<span class="text-gray-400">info@waterfilters.com</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-time-line text-primary"></i>
+</div>
+<span class="text-gray-400">السبت - الخميس: 9:00 ص - 9:00 م</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="mb-4 md:mb-0">
+<p class="text-gray-400 text-sm">© 2025 متجر فلاتر المياه. جميع الحقوق محفوظة.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-gray-400 text-sm">وسائل الدفع المتاحة:</span>
+<div class="flex gap-2">
+<div class="w-10 h-6 flex items-center justify-center bg-white rounded">
+<i class="ri-visa-fill text-blue-800 ri-lg"></i>
+</div>
+<div class="w-10 h-6 flex items-center justify-center bg-white rounded">
+<i class="ri-mastercard-fill text-orange-500 ri-lg"></i>
+</div>
+<div class="w-10 h-6 flex items-center justify-center bg-white rounded">
+<i class="ri-paypal-fill text-blue-600 ri-lg"></i>
+</div>
+<div class="w-10 h-6 flex items-center justify-center bg-white rounded">
+<i class="ri-apple-fill text-gray-800 ri-lg"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+// Mobile menu toggle
+const menuButton = document.querySelector('.ri-menu-line').parentElement;
+const nav = document.querySelector('nav');
+menuButton.addEventListener('click', function() {
+nav.classList.toggle('hidden');
+nav.classList.toggle('flex');
+nav.classList.toggle('flex-col');
+nav.classList.toggle('absolute');
+nav.classList.toggle('top-16');
+nav.classList.toggle('right-0');
+nav.classList.toggle('bg-white');
+nav.classList.toggle('w-full');
+nav.classList.toggle('p-4');
+nav.classList.toggle('shadow-md');
+nav.classList.toggle('z-50');
+});
+});
+</script>
+</body>
+</html>
